@@ -1,6 +1,7 @@
 # HTML5 games
 
-Small collection of HTML5 games I created around 2010, when I had my first iPhone 3GS and HTML5 canvas was still new.  
+Small collection of HTML5 games I created around 2010, when I had my first iPhone 3GS and HTML5 canvas was still new.
+
 All games run entirely client-side in the browser and support both desktop and mobile. Most of them also persist a local high score.
 
 You can play them live at [pretopia.net](https://pretopia.net).
