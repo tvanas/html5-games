@@ -4,17 +4,17 @@ Small collection of HTML5 games I created around 2010, when I had my first iPhon
 
 All games run entirely client-side in the browser and support both desktop and mobile. Most of them also persist a local high score.
 
-You can play them live at [pretopia.net](https://pretopia.net).
+You can play them live at [tvanas.nl](https://tvanas.nl).
 
 ## Games
 
-| Game                                          | Year | Genre                        | Source code            |
-|-----------------------------------------------|------|------------------------------|------------------------|
-| **[BrickIt](https://pretopia.net/brickit)**   | 2010 | Arkanoid-style brick breaker | [brickit/](brickit/)   |
-| **[BounceIt](https://pretopia.net/bounceit)** | 2011 | Endless vertical jumper      | [bounceit/](bounceit/) |
-| **[FloodIt](https://pretopia.net/floodit)**   | 2010 | Color flood puzzle           | [floodit/](floodit/)   |
-| **[SweepIt](https://pretopia.net/sweepit)**   | 2010 | Minesweeper                  | [sweepit/](sweepit/)   |
-| **[SnakeIt](https://pretopia.net/snakeit)**   | 2017 | Snake                        | [snakeit/](snakeit/)   |
+| Game                                       | Year | Genre                        | Source code            |
+|--------------------------------------------|------|------------------------------|------------------------|
+| **[BrickIt](https://tvanas.nl/brickit)**   | 2010 | Arkanoid-style brick breaker | [brickit/](brickit/)   |
+| **[BounceIt](https://tvanas.nl/bounceit)** | 2011 | Endless vertical jumper      | [bounceit/](bounceit/) |
+| **[FloodIt](https://tvanas.nl/floodit)**   | 2010 | Color flood puzzle           | [floodit/](floodit/)   |
+| **[SweepIt](https://tvanas.nl/sweepit)**   | 2010 | Minesweeper                  | [sweepit/](sweepit/)   |
+| **[SnakeIt](https://tvanas.nl/snakeit)**   | 2017 | Snake                        | [snakeit/](snakeit/)   |
 
 ## Technical notes
 
@@ -29,22 +29,22 @@ You can play them live at [pretopia.net](https://pretopia.net).
 
 ## Screenshots
 
-#### BrickIt
+### BrickIt
  
-[<img src="brickit/screenshots/brickit-iphone3gs-gameplay.png" alt="BrickIt screenshot" />](https://pretopia.net/brickit)
+[<img src="brickit/screenshots/brickit-iphone3gs-gameplay.png" alt="BrickIt screenshot" />](https://tvanas.nl/brickit)
 
-#### BounceIt
+### BounceIt
 
-[<img src="bounceit/screenshots/bounceit-iphone3gs-gameplay.png" alt="BounceIt screenshot" width="320" />](https://pretopia.net/bounceit)
+[<img src="bounceit/screenshots/bounceit-iphone3gs-gameplay.png" alt="BounceIt screenshot" width="320" />](https://tvanas.nl/bounceit)
 
-#### FloodIt
+### FloodIt
 
-[<img src="floodit/screenshots/floodit-2014-mobile-gameplay.jpg" alt="FloodIt screenshot" width="320" />](https://pretopia.net/floodit)
+[<img src="floodit/screenshots/floodit-2014-mobile-gameplay.jpg" alt="FloodIt screenshot" width="320" />](https://tvanas.nl/floodit)
 
-#### SweepIt
+### SweepIt
 
-[<img src="sweepit/screenshots/sweepit-2014-mobile-gameplay.jpg" alt="SweepIt screenshot" width="320" />](https://pretopia.net/sweepit)
+[<img src="sweepit/screenshots/sweepit-2014-mobile-gameplay.jpg" alt="SweepIt screenshot" width="320" />](https://tvanas.nl/sweepit)
 
-#### SnakeIt
+### SnakeIt
 
-[<img src="snakeit/screenshots/snakeit-gameplay.jpg" alt="SnakeIt screenshot" width="320" />](https://pretopia.net/snakeit)
+[<img src="snakeit/screenshots/snakeit-gameplay.jpg" alt="SnakeIt screenshot" width="320" />](https://tvanas.nl/snakeit)

@@ -4,7 +4,7 @@ BrickIt is an HTML5 breakout / Arkanoid style brick breaker that runs fully in t
 
 In October 2010 BrickIt won second prize (USD $2,000) in Spil Games' html5contest.com, a monthly HTML5 [game contest](https://techcrunch.com/2010/08/31/spil-games-embraces-html5-to-take-its-casual-games-mobile-launches-developer-contest/).
 
-Play BrickIt here: https://pretopia.net/brickit
+Play BrickIt here: https://tvanas.nl/brickit
 
 ## Features
 
@@ -30,17 +30,17 @@ Play BrickIt here: https://pretopia.net/brickit
 
 ## Screenshots
 
-#### Menu (on iPhone 3GS)
+### Menu (on iPhone 3GS)
  
-[<img src="screenshots/brickit-iphone3gs-menu.png" alt="BrickIt menu" />](https://pretopia.net/brickit)
+[<img src="screenshots/brickit-iphone3gs-menu.png" alt="BrickIt menu" />](https://tvanas.nl/brickit)
 
-#### Gameplay (on iPhone 3GS)
+### Gameplay (on iPhone 3GS)
 
-[<img src="screenshots/brickit-iphone3gs-gameplay.png" alt="BrickIt gameplay" />](https://pretopia.net/brickit)
+[<img src="screenshots/brickit-iphone3gs-gameplay.png" alt="BrickIt gameplay" />](https://tvanas.nl/brickit)
 
-[<img src="screenshots/brickit-iphone3gs-gameplay-2.png" alt="BrickIt gameplay" />](https://pretopia.net/brickit)
+[<img src="screenshots/brickit-iphone3gs-gameplay-2.png" alt="BrickIt gameplay" />](https://tvanas.nl/brickit)
 
-[<img src="screenshots/brickit-iphone3gs-gameplay-3.png" alt="BrickIt gameplay" />](https://pretopia.net/brickit)
+[<img src="screenshots/brickit-iphone3gs-gameplay-3.png" alt="BrickIt gameplay" />](https://tvanas.nl/brickit)
 
 ## Related
 

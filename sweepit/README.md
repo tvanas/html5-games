@@ -2,7 +2,7 @@
 
 SweepIt is a browser-based Minesweeper-style game written in vanilla JavaScript. I built it in 2010, right after [FloodIt](../floodit), reusing the same grid-based approach and expanding it into a full minefield with timing and high scores.
 
-Play SweepIt here: https://pretopia.net/sweepit
+Play SweepIt here: https://tvanas.nl/sweepit
 
 ## Features
 
@@ -20,10 +20,10 @@ Play SweepIt here: https://pretopia.net/sweepit
 
 ## Screenshots
 
-#### 2010 styling on iPhone 3GS
+### 2010 styling on iPhone 3GS
 
-[<img src="screenshots/sweepit-2010-iphone3gs-gameplay.png" alt="SweepIt gameplay (2010)" width="320" />](https://pretopia.net/sweepit)
+[<img src="screenshots/sweepit-2010-iphone3gs-gameplay.png" alt="SweepIt gameplay (2010)" width="320" />](https://tvanas.nl/sweepit)
 
-#### 2014 styling update
+### 2014 styling update
 
-[<img src="screenshots/sweepit-2014-mobile-gameplay.jpg" alt="SweepIt gameplay (2014)" width="320" />](https://pretopia.net/sweepit)
+[<img src="screenshots/sweepit-2014-mobile-gameplay.jpg" alt="SweepIt gameplay (2014)" width="320" />](https://tvanas.nl/sweepit)

@@ -2,7 +2,7 @@
 
 FloodIt is a simple color flood puzzle game for the browser. It was the first JavaScript game I ever wrote (back in 2010), and building it taught me a lot of the basics I used in later projects.
 
-Play FloodIt here: https://pretopia.net/floodit
+Play FloodIt here: https://tvanas.nl/floodit
 
 ## Features
 
@@ -22,10 +22,10 @@ Play FloodIt here: https://pretopia.net/floodit
 
 ## Screenshots
 
-#### 2010 styling on iPhone 3GS
+### 2010 styling on iPhone 3GS
 
-[<img src="screenshots/floodit-2010-iphone3gs-gameplay.png" alt="FloodIt gameplay" width="320" />](https://pretopia.net/floodit)
+[<img src="screenshots/floodit-2010-iphone3gs-gameplay.png" alt="FloodIt gameplay" width="320" />](https://tvanas.nl/floodit)
 
-#### 2014 styling update
+### 2014 styling update
 
-[<img src="screenshots/floodit-2014-mobile-gameplay.jpg" alt="FloodIt gameplay" width="320" />](https://pretopia.net/floodit)
+[<img src="screenshots/floodit-2014-mobile-gameplay.jpg" alt="FloodIt gameplay" width="320" />](https://tvanas.nl/floodit)

@@ -4,7 +4,7 @@ SnakeIt is a minimalist HTML5 homage to the [Snake](https://en.wikipedia.org/wik
 
 I wrote it in early 2017 after about six years of not coding. Most of the game came together during an intercontinental flight, using the same JavaScript habits I had back in 2010 even though the language had moved on quite a bit by then.
 
-Play SnakeIt here: https://pretopia.net/snakeit
+Play SnakeIt here: https://tvanas.nl/snakeit
 
 ## Features
 
@@ -25,6 +25,6 @@ Play SnakeIt here: https://pretopia.net/snakeit
 
 ## Screenshots
 
-#### Gameplay (mobile)
+### Gameplay (mobile)
 
-[<img src="screenshots/snakeit-gameplay.jpg" alt="SnakeIt gameplay" width="320" />](https://pretopia.net/snakeit)
+[<img src="screenshots/snakeit-gameplay.jpg" alt="SnakeIt gameplay" width="320" />](https://tvanas.nl/snakeit)

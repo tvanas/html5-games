@@ -4,7 +4,7 @@ BounceIt is an endless vertical jumper built in HTML5 that runs fully in the bro
 
 I built it in late 2010 right after [BrickIt](../brickit), reusing much of the same `<canvas>` "engine" and performance tuning tricks, and wrapped it up in January 2011.
 
-Play BounceIt here: https://pretopia.net/bounceit
+Play BounceIt here: https://tvanas.nl/bounceit
 
 ## Features
 
@@ -29,14 +29,14 @@ Play BounceIt here: https://pretopia.net/bounceit
 
 ## Screenshots
 
-#### Menu (on iPhone 3GS)
+### Menu (on iPhone 3GS)
 
-[<img src="screenshots/bounceit-iphone3gs-menu.png" alt="BounceIt menu" />](https://pretopia.net/bounceit)
+[<img src="screenshots/bounceit-iphone3gs-menu.png" alt="BounceIt menu" />](https://tvanas.nl/bounceit)
 
-#### Gameplay (on iPhone 3GS)
+### Gameplay (on iPhone 3GS)
 
-[<img src="screenshots/bounceit-iphone3gs-gameplay.png" alt="BounceIt gameplay" />](https://pretopia.net/bounceit)
+[<img src="screenshots/bounceit-iphone3gs-gameplay.png" alt="BounceIt gameplay" />](https://tvanas.nl/bounceit)
 
-[<img src="screenshots/bounceit-iphone3gs-gameplay-2.png" alt="BounceIt gameplay" />](https://pretopia.net/bounceit)
+[<img src="screenshots/bounceit-iphone3gs-gameplay-2.png" alt="BounceIt gameplay" />](https://tvanas.nl/bounceit)
 
-[<img src="screenshots/bounceit-iphone3gs-gameplay-3.png" alt="BounceIt gameplay" />](https://pretopia.net/bounceit)
+[<img src="screenshots/bounceit-iphone3gs-gameplay-3.png" alt="BounceIt gameplay" />](https://tvanas.nl/bounceit)
